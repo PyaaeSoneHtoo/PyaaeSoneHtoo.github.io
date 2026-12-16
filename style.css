@@ -1,15 +1,15 @@
 /* ==========================================================================
-   CSS Variables & Typography (Ultra Modern Glassmorphism Theme)
+   CSS Variables & Typography (Deep Ocean Theme)
    ========================================================================== */
    :root {
-    --bg-dark: #0f1115; /* Extremely dark grey, almost black */
-    --bg-light: rgba(255, 255, 255, 0.03); /* Faint white for glass panels */
-    --bg-lighter: rgba(255, 255, 255, 0.06); 
-    --accent: #60a5fa; /* Modern soft blue */
-    --accent-secondary: #a78bfa; /* Soft purple for gradients */
-    --accent-tint: rgba(96, 165, 250, 0.1);
-    --text-main: #f8fafc; /* Crisp white */
-    --text-muted: #94a3b8; /* Slate grey */
+    --bg-dark: #06202b; /* Deep ocean teal-black */
+    --bg-light: rgba(34, 211, 238, 0.04); /* Faint cyan for glass panels */
+    --bg-lighter: rgba(34, 211, 238, 0.08); 
+    --accent: #22d3ee; /* Ocean cyan */
+    --accent-secondary: #14b8a6; /* Deep teal for gradients */
+    --accent-tint: rgba(34, 211, 238, 0.1);
+    --text-main: #ecfeff; /* Foam white */
+    --text-muted: #a5c8d4; /* Sea mist */
     --font-sans: 'Inter', sans-serif; /* Silicon Valley standard font */
     --font-mono: 'JetBrains Mono', monospace; /* Developer standard mono font */
     --nav-height: 100px;
@@ -113,8 +113,8 @@ ul {
     z-index: -1;
     opacity: 1;
     pointer-events: none;
-    background: radial-gradient(circle at 15% 50%, rgba(96, 165, 250, 0.08), transparent 25%),
-                radial-gradient(circle at 85% 30%, rgba(167, 139, 250, 0.08), transparent 25%);
+    background: radial-gradient(circle at 15% 50%, rgba(34, 211, 238, 0.08), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(20, 184, 166, 0.08), transparent 25%);
 }
 
 /* ==========================================================================
@@ -135,12 +135,12 @@ ul {
     color: #ffffff;
     background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
     border: none;
-    box-shadow: 0 4px 15px rgba(96, 165, 250, 0.2);
+    box-shadow: 0 4px 15px rgba(34, 211, 238, 0.2);
 }
 
 .btn-primary:hover {
     background: linear-gradient(135deg, var(--accent-secondary), var(--accent));
-    box-shadow: 0 6px 20px rgba(167, 139, 250, 0.3);
+    box-shadow: 0 6px 20px rgba(20, 184, 166, 0.3);
     transform: translateY(-2px);
 }
 
@@ -460,13 +460,13 @@ section {
     background-color: var(--bg-dark);
     border: 2px solid var(--accent);
     z-index: 1;
-    box-shadow: 0 0 0 4px rgba(96, 165, 250, 0.1);
+    box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.1);
     transition: all 0.3s ease;
 }
 
 .timeline-item:hover .timeline-dot {
     background-color: var(--accent);
-    box-shadow: 0 0 0 6px rgba(96, 165, 250, 0.2);
+    box-shadow: 0 0 0 6px rgba(34, 211, 238, 0.2);
 }
 
 .timeline-content h3 {
@@ -730,7 +730,7 @@ footer p {
         justify-content: center;
         align-items: center;
         transition: right 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
-        box-shadow: -10px 0px 30px -15px rgba(2,12,27,0.7);
+        box-shadow: -10px 0px 30px -15px rgba(2,20,27,0.7);
     }
 
     .nav-links.nav-active {
