@@ -1,15 +1,15 @@
 const projects = [
-  {cat:"business", featured:true, grad:"linear-gradient(92deg,#ff5f9e,#ff9a5a)", tag:"Featured · Business system",
+  {cat:"business", grad:"linear-gradient(92deg,#ff5f9e,#ff9a5a)", tag:"Business system",
    title:"King Travel · Franchise Ledger",
    desc:"A franchise ledger portal for King Travel & Tours and its network of ~366 franchise shops across Myanmar. Each shop sees only its own ledger and commission share, while the owner manages bus companies, routes, per-seat commission splits, and payment proofs. Bookings also come in through a Telegram bot flow (company → route → passenger → seat numbers) with automatic seat counting.",
    tech:["Flutter","Firebase Firestore","Telegram Bot API","GitHub Pages"],
    links:[["Live site","https://kingtraveltours.dpdns.org"],["GitHub","https://github.com/King-Travel-Tours/king-travel-web"]]},
-  {cat:"business", featured:true, grad:"linear-gradient(92deg,#7c5cff,#22d3ee)", tag:"Featured · Business system",
+  {cat:"business", grad:"linear-gradient(92deg,#7c5cff,#22d3ee)", tag:"Business system",
    title:"StoreApp · POS, Inventory & Vendors",
    desc:"A full store and restaurant management system: POS with barcode/Product ID search, discount, payment methods, table and hold/recall bills, plus inventory with stock movements and low-stock alerts, vendors, purchase orders received into stock, customers, expenses, sales history with void, and date-range reports with CSV export. Products follow a real retail data structure (group, category, barcode, Product ID, vendor, cost, selling price, margin, SOH) with XLSX import, and kitchen/bar/receipt printing is routed manually per product.",
    tech:["Python","PyQt6","SQLite","openpyxl","ESC/POS Printing"],
    links:[["GitHub","https://github.com/PyaaeSoneHtoo/store_app"]]},
-  {cat:"automation", featured:true, grad:"linear-gradient(92deg,#0b3d5c,#c9a227)", tag:"Featured · AI · RAG Bot",
+  {cat:"automation", grad:"linear-gradient(92deg,#0b3d5c,#c9a227)", tag:"AI · RAG Bot",
    title:"UAE Law Guide · Telegram RAG Bot",
    desc:"A Telegram bot that answers UAE law questions from 122 official law documents (8,259 indexed chunks) covering federal law, all 7 emirates and Dubai RTA — labour, rent, visa, family, business, tax and traffic fines. Answers are grounded in the retrieved law text with law/article citations: Gemini only fixes spelling, translates and rephrases, it never supplies the facts. Supports 11 languages (including Burmese), topic buttons, gratuity / rent / overstay / speeding calculators, and voice & photo questions, with a 10-questions-per-day rate limit. Runs 24/7 on Oracle Cloud Always Free. A legal information guide — not a lawyer and not legal advice.",
    tech:["Python","TF-IDF RAG","Gemini","Telegram Bot API","Oracle Cloud"],
@@ -82,10 +82,10 @@ const jobs = [
 ];
 
 
-// render projects as bento tiles (featured = wide)
+// render projects as bento tiles (all equal)
 const grid = document.getElementById("projectsGrid");
 grid.innerHTML = projects.map(p => `
-  <article class="tile proj reveal ${p.featured ? "wide" : "wide"}" data-cat="${p.cat}">
+  <article class="tile proj reveal wide" data-cat="${p.cat}">
     <span class="tag">${p.tag}</span>
     <h3>${p.title}</h3>
     <p>${p.desc}</p>
