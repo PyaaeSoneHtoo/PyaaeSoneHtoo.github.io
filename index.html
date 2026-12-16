@@ -1,407 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pyae Sone Htoo | Developer Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pyae Sone Htoo — Business, Sales & Software</title>
+<meta name="description" content="Pyae Sone Htoo — business development, sales and customer service professional in the UAE who also builds software: King Travel franchise ledger, StoreApp POS & inventory, Telegram automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <div class="loader">
-        <div class="spinner"></div>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#home">Pyae Sone Htoo</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a>
+      <a class="cta" href="#contact">Contact</a>
     </div>
+  </nav>
 
-    <canvas id="bg-canvas"></canvas>
+  <header class="hero reveal" id="home">
+    <span class="pill"><span class="dot"></span> Open to opportunities in the UAE</span>
+    <h1>Business growth,<br><span>powered by software.</span></h1>
+    <p>I'm Pyae Sone Htoo — sales and franchise professional with 10+ years across Myanmar and the UAE, building ledgers, POS systems and bots that real businesses run on.</p>
+    <div class="row">
+      <a class="btn" href="#projects">View projects</a>
+      <a class="btn alt" href="Pyae Sone Htoo.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Resume</a>
+      <a class="btn alt" href="https://wa.me/971502427959" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </header>
 
-    <nav class="navbar">
-        <div class="logo">PSH<span class="dot">.</span></div>
-        <div class="menu-toggle">
-            <i class="fas fa-bars"></i>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+  <!-- BENTO HIGHLIGHTS -->
+  <div class="grid">
+    <a class="tile wide dark reveal" href="https://kingtraveltours.dpdns.org" target="_blank" rel="noopener">
+      <div class="icon">✈️</div><h3>King Travel · Franchise Ledger</h3>
+      <p>Ledger portal for ~366 franchise shops — each shop sees only its own data and commission share. Telegram bot bookings with automatic seat counting.</p>
+      <div class="chips"><span>Flutter</span><span>Firebase</span><span>Telegram Bot</span></div>
+    </a>
+    <div class="tile blue reveal"><strong class="big">~366</strong><p>Franchise shops on the King Travel network</p></div>
+    <div class="tile reveal"><strong class="big">10+</strong><p>Years in sales, retail &amp; hospitality</p></div>
+    <a class="tile reveal" href="https://github.com/PyaaeSoneHtoo/store_app" target="_blank" rel="noopener"><div class="icon">🧾</div><h3>StoreApp</h3><p>POS, inventory, vendors &amp; purchase orders in one system.</p></a>
+    <a class="tile reveal" href="https://videopipeline.myanmardev.com/" target="_blank" rel="noopener"><div class="icon">🎬</div><h3>Video Pipeline</h3><p>AI video workflow: downloads, ad-cutting, TikTok upload.</p></a>
+    <div class="tile wide reveal" id="about"><h3>What I do</h3>
+      <p>Sales &amp; marketing, franchise partner management, CRM, inventory and customer service — with Python automation as the edge. BA Economics, Yangon University of Distance Education.</p>
+      <div class="chips"><span>Sales</span><span>Franchise</span><span>CRM</span><span>Customer Service</span><span>Python</span><span>PyQt6</span><span>Firebase</span><span>Telegram Bots</span></div>
+    </div>
+  </div>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <p class="greeting">Hi, my name is</p>
-                    <h1 class="name">Pyae Sone Htoo.</h1>
-                    <h2 class="title">I build things for YOU.</h2>
-                    <p class="description">
-                        I'm a passionate developer with a diverse background in IT support, sales, and customer service. Currently focused on expanding my skills in Python and building accessible, human-centered products.
-                    </p>
-                    <div class="hero-cta">
-                        <a href="#projects" class="btn btn-primary">Check out my work</a>
-                        <a href="Pyae Sone Htoo.pdf" target="_blank" class="btn btn-outline"><i class="fas fa-file-pdf"></i> Resume</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <h2 class="sec reveal" id="projects">Projects</h2>
+  <div class="filters reveal" id="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="business">Business systems</button>
+    <button class="filter" data-filter="automation">Automation</button>
+    <button class="filter" data-filter="apps">Apps</button>
+  </div>
+  <div class="grid" id="projectsGrid"></div>
 
-        <!-- About Section -->
-        <section id="about" class="about">
-            <h2 class="section-heading"><span>01.</span> About Me</h2>
-            <div class="about-container">
-                <div class="about-text">
-                    <p>Hello! My name is Pyae Sone Htoo and I am a highly motivated, self-taught developer with a deep passion for writing clean, efficient code and solving complex technical challenges.</p>
-                    
-                    <p>My journey into the world of tech started in IT support and customer relations, where I spent years troubleshooting office networks, managing infrastructure, and dealing directly with clients. Over time, I realized that I didn't just want to fix systems—I wanted to build them from the ground up.</p>
+  <h2 class="sec reveal" id="experience">Experience</h2>
+  <div class="tile full reveal" id="jobsTile"></div>
 
-                    <p>I hold a Bachelor's degree in Arts with a focus on Economics from Yangon University of Distance Education. To bridge the gap between my academic background and my technical ambitions, I have continuously pursued advanced learning. I have successfully earned prestigious certifications, including the Meta Programming in Python Certification, Google Technical Support Fundamentals and another few certifications.</p>
+  <h2 class="sec reveal" id="certifications">Certifications</h2>
+  <div class="grid">
+    <a class="tile cert reveal" href="https://www.coursera.org/account/accomplishments/verify/C0OS2OMIHO6Z" target="_blank"><div class="icon">🐍</div><h3>Programming in Python</h3><p>Meta (Coursera) · March 2026</p><small>Verify ↗</small></a>
+    <a class="tile cert reveal" href="https://www.coursera.org/account/accomplishments/verify/NT1Z87ARBP9U" target="_blank"><div class="icon">🛠️</div><h3>Technical Support Fundamentals</h3><p>Google (Coursera) · Feb 2026</p><small>Verify ↗</small></a>
+    <a class="tile cert reveal" href="https://www.skillfront.com/Badges/74250926537478" target="_blank"><div class="icon">💼</div><h3>Business &amp; Entrepreneurship</h3><p>SkillFront · Foundations</p><small>Verify ↗</small></a>
+    <div class="tile reveal"><div class="icon">🎓</div><h3>BA Economics</h3><p>Yangon University of Distance Education</p></div>
+  </div>
 
-                    <p>Today, my main focus is on backend automation, building robust Telegram bots, scripting web scrapers, and developing user-friendly frontend interfaces. I thrive in environments where I can leverage my diverse background—combining logical programming skills with the business acumen I gained from sales and management.</p>
-                    
-                    <p>Here are a few technologies and concepts I've been working with recently:</p>
-                    <ul class="skills-list">
-                        <li>Python</li>
-                        <li>JavaScript (ES6+)</li>
-                        <li>HTML & CSS</li>
-                        <li>Kotlin</li>
-                        <li>IT Infrastructure</li>
-                        <li>Data Entry</li>
-                        <li>JavaSE</li>
-                        <li>Web Scraping</li>
-                        <li>Business Management</li>
-                        <li>Digital Marketing</li>
-                    </ul>
-                </div>
-                        </div>
-        </section>
+  <div class="tile full dark contact reveal" id="contact">
+    <h3>Let's work together</h3>
+    <p>Business development, sales, customer service &amp; operations — Dubai, UAE. My inbox is always open.</p>
+    <div class="row">
+      <a class="btn" href="https://wa.me/971502427959" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a class="btn alt" href="mailto:pyaesonehtoo@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+      <a class="btn alt" href="https://t.me/notioff_219" target="_blank"><i class="fab fa-telegram-plane"></i> Telegram</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/PyaaeSoneHtoo" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/pyaesonehtoo/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://www.upwork.com/freelancers/~01ab5a4362d18bbc34" target="_blank" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+    </div>
+  </div>
 
-        <!-- Certifications Section -->
-        <section id="certifications" class="certifications">
-            <h2 class="section-heading"><span>02.</span> Certifications</h2>
-            <div class="certifications-grid">
-                <!-- Cert 1 -->
-                <div class="cert-card">
-                    <div class="cert-icon"><i class="fab fa-python"></i></div>
-                    <div class="cert-details">
-                        <h4>Programming in Python</h4>
-                        <p>Meta (Coursera) &middot; March 2026</p>
-                        <a href="https://www.coursera.org/account/accomplishments/verify/C0OS2OMIHO6Z" target="_blank">Verify <i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                        </div>
-                
-                <!-- Cert 2 -->
-                <div class="cert-card">
-                    <div class="cert-icon"><i class="fab fa-google"></i></div>
-                    <div class="cert-details">
-                        <h4>Technical Support Fundamentals</h4>
-                        <p>Google (Coursera) &middot; Feb 2026</p>
-                        <a href="https://www.coursera.org/account/accomplishments/verify/NT1Z87ARBP9U" target="_blank">Verify <i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                        </div>
-
-                <!-- Cert 3 -->
-                <div class="cert-card">
-                    <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
-                    <div class="cert-details">
-                        <h4>Foundations Of Business And Enterpreneurship</h4>
-                        <p>SkillFront &middot; ISO/Ie fEC 27001&trade;</p>
-                        <a href="https://www.skillfront.com/Badges/74250926537478" target="_blank">Verify <i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="experience">
-            <h2 class="section-heading"><span>03.</span> Where I've Worked</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Barista <span>@ Master Catering</span></h3>
-                        <p class="timeline-date">June 2026 - Present</p>
-                        <ul>
-                            <li>Expertly prepare and serve handcrafted espresso-based beverages, specialty coffees, teas, and customized drinks following exact recipes and presentation standards.</li>
-                            <li>Operate, calibrate, clean, and maintain commercial espresso machines, precision grinders, and brewing equipment to ensure consistent flavor profiles.</li>
-                            <li>Deliver warm, engaging customer service in a high-volume hospitality environment, managing rush hours efficiently with attention to detail.</li>
-                            <li>Accurately handle cash and POS transactions, process payments, and ensure precision with billing and daily register balancing.</li>
-                            <li>Monitor and manage stock levels for coffee beans, fresh milk, syrups, and disposable supplies, coordinating stock refills to prevent service disruptions.</li>
-                            <li>Strictly adhere to food safety, hygiene, and cleanliness guidelines, maintaining a spotless workstation and dining area.</li>
-                            <li>Assist with event setups and high-profile catering functions, providing swift beverage service and accommodating special guest requests.</li>
-                            <li>Build strong customer rapport by recommending signature beverages and seasonal selections, enhancing overall guest satisfaction.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Cashier & Clerk <span>@ Circle K - U.A.E</span></h3>
-                        <p class="timeline-date">October 2023 - November 2025</p>
-                        <ul>
-                            <li>Ensured customer satisfaction through greeting, explaining products, and building customer loyalty.</li>
-                            <li>Handled cash transactions, maintained accurate records, and balanced the cash register at the end of each shift.</li>
-                            <li>Promoted products and services through effective sales techniques and customer engagement.</li>
-                            <li>Provided excellent customer service by addressing inquiries, resolving issues, and ensuring a positive shopping experience.</li>
-                            <li>Managed inventory, restocked shelves, and maintained a clean and organized store environment.</li>
-                            <li>Collaborated with team members to achieve sales targets and maintain store standards.</li>
-                            <li>Adhered to company policies and procedures, including health and safety regulations.</li>
-                            <li>Received positive feedback from customers and supervisors for outstanding service and teamwork.</li>
-                            <li>Processed invoices and maintained accurate financial records.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>Marketing & Sales Representative <span>@ King Travel & Tours (Yangon)</span></h3>
-                        <p class="timeline-date">October 2016 - September 2022</p>
-                        <ul>
-                            <li>Identified retail partners to sell ticket services and promotional packages.</li>
-                            <li>Managed stock refills for partner stores and efficiently collected revenue from sales.</li>
-                            <li>Created and implemented marketing campaigns to promote travel packages and services.</li>
-                            <li>Conducted market research to identify new opportunities and trends.</li>
-                            <li>Built and maintained strong relationships with clients and partners to drive sales growth.</li>
-                            <li>Collaborated with the sales team to achieve monthly and quarterly sales targets.</li>
-                            <li>Provided excellent customer service by addressing inquiries and resolving issues promptly.</li>
-                            <li>Managed seasonal promotions and special offers to attract new customers and retain existing ones.</li>
-                            <li>Utilized CRM software to track customer interactions and sales performance, providing insights for future strategies.</li>
-                            <li>Received recognition for outstanding sales performance and customer service excellence.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <h3>IT Support & Office Assistant <span>@ Nayan International College (Yangon)</span></h3>
-                        <p class="timeline-date">June 2014 - August 2016</p>
-                        <ul>
-                            <li>Set up and maintained technical equipment including printers, projectors, and office networks.</li>
-                            <li>Troubleshot system issues, scheduled classes, and organized critical office documents.</li>
-                            <li>Provided technical support to staff and students, resolving hardware and software issues efficiently.</li>
-                            <li>Managed office supplies and inventory, ensuring the smooth operation of daily activities.</li>
-                            <li>Assisted in the organization of college events and activities, contributing to a positive campus environment.</li>
-                            <li>Maintained accurate records of IT assets and office documentation, ensuring compliance with institutional policies.</li>
-                            <li>Collaborated with the IT team to implement new technologies and improve existing systems, enhancing overall efficiency.</li>
-                            <li>Provided training and support to staff and students on the use of office equipment and software applications.</li>
-                            <li>Received positive feedback for exceptional technical support and organizational skills, contributing to the smooth operation of the college
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="projects">
-            <h2 class="section-heading"><span>04.</span> Some Things I've Built</h2>
-            <div class="projects-grid">
-                <!-- Project King Travel -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="folder-icon"><i class="far fa-folder"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/King-Travel-Tours/king-travel-web" target="_blank" rel="noopener" title="GitHub Repository"><i class="fab fa-github"></i></a>
-                            <a href="https://kingtraveltours.dpdns.org" target="_blank" rel="noopener" title="Live Website"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title"><a href="https://kingtraveltours.dpdns.org" target="_blank" rel="noopener">King Travel &middot; Franchise Ledger</a></h3>
-                    <div class="project-description">
-                        <p>A franchise ledger portal for King Travel &amp; Tours and its network of ~366 franchise shops across Myanmar. Each shop sees only its own ledger and commission share, while the owner manages bus companies, routes, per-seat commission splits, and payment proofs. Bookings also come in through a Telegram bot flow (company &rarr; route &rarr; passenger &rarr; seat numbers) with automatic seat counting.</p>
-                    </div>
-                    <ul class="project-tech-list">
-                        <li>Flutter</li>
-                        <li>Firebase Firestore</li>
-                        <li>Telegram Bot API</li>
-                        <li>GitHub Pages</li>
-                    </ul>
-                </div>
-
-                <!-- Project StoreApp -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="folder-icon"><i class="far fa-folder"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/PyaaeSoneHtoo/store_app" target="_blank" rel="noopener" title="GitHub Repository"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title"><a href="https://github.com/PyaaeSoneHtoo/store_app" target="_blank" rel="noopener">StoreApp &middot; POS, Inventory &amp; Vendors</a></h3>
-                    <div class="project-description">
-                        <p>A full store and restaurant management system: POS with barcode/Product ID search, discount, payment methods, table and hold/recall bills, plus inventory with stock movements and low-stock alerts, vendors, purchase orders received into stock, customers, expenses, sales history with void, and date-range reports with CSV export. Products follow a real retail data structure (group, category, barcode, Product ID, vendor, cost, selling price, margin, SOH) with XLSX import, and kitchen/bar/receipt printing is routed manually per product.</p>
-                    </div>
-                    <ul class="project-tech-list">
-                        <li>Python</li>
-                        <li>PyQt6</li>
-                        <li>SQLite</li>
-                        <li>openpyxl</li>
-                        <li>ESC/POS Printing</li>
-                    </ul>
-                </div>
-
-                <!-- Project Video Pipeline Suite -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="folder-icon"><i class="far fa-folder"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/vibecode-ting/videopipeline" target="_blank" rel="noopener" title="GitHub Repository"><i class="fab fa-github"></i></a>
-                            <a href="https://videopipeline.myanmardev.com/" target="_blank" rel="noopener" title="Live Website"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title"><a href="https://videopipeline.myanmardev.com/" target="_blank" rel="noopener">Video Pipeline Suite</a></h3>
-                    <div class="project-description">
-                        <p>An all-in-one Myanmar-first desktop video workflow application and product portal. Automates downloading from Telegram (including save-restricted channels) and YouTube up to 4K, AI intro ad detection and cutting via Gemini/DeepSeek/Local LLM, smart batch renaming, Telegram Channel Studio scheduling, Playwright-based TikTok uploading, and hardware-locked licensing.</p>
-                    </div>
-                    <ul class="project-tech-list">
-                        <li>Python</li>
-                        <li>PyQt6</li>
-                        <li>Telethon</li>
-                        <li>Gemini AI</li>
-                        <li>Playwright</li>
-                        <li>FFmpeg</li>
-                    </ul>
-                </div>
-
-                <!-- Project YT_Music_Downloader (SoundFetch) -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="folder-icon"><i class="far fa-folder"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/PyaaeSoneHtoo/YT_Music_Downloader" target="_blank" title="View Source"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title"><a href="https://github.com/PyaaeSoneHtoo/YT_Music_Downloader" target="_blank">SoundFetch &middot; YT Music Suite</a></h3>
-                    <div class="project-description">
-                        <p>A cross-platform high-fidelity YouTube music downloader and converter. Features automated ID3/M4A/FLAC metadata tagging, HD album art embedding, and dual interface modes: a modern CustomTkinter Desktop GUI and a Spotify-inspired Web Dashboard with real-time SSE progress streaming and in-browser playback.</p>
-                    </div>
-                    <ul class="project-tech-list">
-                        <li>Python</li>
-                        <li>yt-dlp</li>
-                        <li>FFmpeg</li>
-                        <li>CustomTkinter</li>
-                        <li>Flask</li>
-                        <li>Mutagen</li>
-                    </ul>
-                </div>
-
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="folder-icon"><i class="far fa-folder"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/PyaaeSoneHtoo/MiniGame" target="_blank"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title"><a href="https://github.com/PyaaeSoneHtoo/MiniGame" target="_blank">MiniGame Collection</a></h3>
-                    <div class="project-description">
-                        <p>A fun and interactive collection of mini-games built entirely with Python. Demonstrates logic implementation, game loops, and basic user interactions.</p>
-                    </div>
-                    <ul class="project-tech-list">
-                        <li>Python</li>
-                        <li>Game Logic</li>
-                    </ul>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="folder-icon"><i class="far fa-folder"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/PyaaeSoneHtoo/Telegram-Super" target="_blank"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title"><a href="https://github.com/PyaaeSoneHtoo/Telegram-Super" target="_blank">Telegram Super</a></h3>
-                    <div class="project-description">
-                        <p>An advanced Telegram automation and management tool. Streamlines group management and automates repetitive administrative tasks for large communities.</p>
-                    </div>
-                    <ul class="project-tech-list">
-                        <li>Kotlin</li>
-                        <li>Telegram API</li>
-                        <li>Automation</li>
-                    </ul>
-                </div>
-
-                                <!-- Project Chatting_with_Firebase -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="folder-icon"><i class="far fa-folder"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/PyaaeSoneHtoo/Chatting_with_Firebase" target="_blank"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title"><a href="https://github.com/PyaaeSoneHtoo/Chatting_with_Firebase" target="_blank">Firebase Chat App</a></h3>
-                    <div class="project-description">
-                        <p>A modern, sleek desktop chat application utilizing PyQt6 for the GUI and Firebase for real-time messaging and user authentication. Features custom, clean UI elements and dynamic state updates.</p>
-                    </div>
-                    <ul class="project-tech-list">
-                        <li>Python</li>
-                        <li>PyQt6</li>
-                        <li>Firebase</li>
-                        <li>Realtime DB</li>
-                    </ul>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card">
-                    <div class="project-header">
-                        <div class="folder-icon"><i class="far fa-folder"></i></div>
-                        <div class="project-links">
-                            <a href="https://github.com/PyaaeSoneHtoo/Telegram_Manager" target="_blank"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title"><a href="https://github.com/PyaaeSoneHtoo/Telegram_Manager" target="_blank">Telegram Manager</a></h3>
-                    <div class="project-description">
-                        <p>A Python-based utility for managing Telegram bots and channels. Designed for efficiency and ease of use when handling multiple Telegram assets.</p>
-                    </div>
-                    <ul class="project-tech-list">
-                        <li>Python</li>
-                        <li>Telegram Bot API</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <h2 class="section-heading"><span>05.</span> Where to Contact</h2>
-            <h3 class="contact-title">Get In Touch</h3>
-            <p class="contact-text">
-                I'm currently looking for new opportunities, whether that's freelance work, a full-time role, or just a chance to collaborate. My inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!
-            </p>
-            
-            <div class="contact-buttons">
-                <a href="mailto:pyaesonehtoo@gmail.com" class="btn btn-outline btn-large btn-email">
-                    <i class="fas fa-envelope"></i> Email Me
-                </a>
-                <a href="https://wa.me/971502427959" target="_blank" class="btn btn-outline btn-large btn-whatsapp">
-                    <i class="fab fa-whatsapp"></i> WhatsApp
-                </a>
-                <a href="https://t.me/notioff_219" target="_blank" class="btn btn-outline btn-large btn-telegram">
-                    <i class="fab fa-telegram-plane"></i> Telegram
-                </a>
-            </div>
-            
-            <div class="social-links">
-                <a href="https://github.com/PyaaeSoneHtoo" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/pyaesonehtoo/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://t.me/notioff_219" target="_blank" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
-                <a href="https://www.upwork.com/freelancers/~01ab5a4362d18bbc34" target="_blank" aria-label="Upwork">
-                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.062-1.227l-1.745 6.484-2.224-.597 1.636-6.079c-1.002-1.026-1.777-2.316-2.242-3.774l-1.373 5.105-2.224-.598 1.942-7.217h2.296l-.606 2.25c.348 1.137.95 2.146 1.745 2.96l.848-3.153h2.18l-.754 2.802c.706.536 1.48.868 2.296.868 1.42 0 2.604-1.045 2.604-2.553 0-1.638-1.503-2.585-3.006-2.585h-1.308l.685-2.547h.624c2.618 0 5.106 1.574 5.106 4.793 0 2.58-1.928 4.787-4.225 4.787zm-7.61-4.707c-.126-.407-.206-.827-.238-1.253h-1.996l-.503 1.868c.84-.047 1.643-.255 2.394-.615h.343z"></path></svg>
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>Built with <i class="fas fa-heart"></i> & <i class="fas fa-coffee"></i> by Pyae Sone Htoo</p>
-        <p class="copyright">&copy; 2026 All Rights Reserved</p>
-    </footer>
-
-    <!-- Anime.js for animations -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
-    <script src="script.js"></script>
+  <footer>Built with <i class="fas fa-heart"></i> &amp; <i class="fas fa-coffee"></i> by Pyae Sone Htoo · © 2026 · pyaaesonehtoo.cv</footer>
+</div>
+<script src="script.js"></script>
 </body>
 </html>
